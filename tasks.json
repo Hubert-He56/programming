@@ -1,0 +1,62 @@
+[
+  {
+    "content": "我明天去广州跑步",
+    "created_at": "2025-08-11T11:13:29.136044",
+    "processed": true,
+    "details": {
+      "weather": {
+        "condition": "晴朗",
+        "temperature": "25°C",
+        "suggestion": "天气适宜，建议穿轻便运动装备。"
+      },
+      "traffic": {
+        "condition": "畅通",
+        "estimated_time": "30分钟"
+      }
+    },
+    "type": "schedule",
+    "start_time": "2025-08-12T09:00:00",
+    "end_time": "2025-08-12T10:00:00",
+    "location": "广州跑步"
+  },
+  {
+    "content": "记得完成项目报告",
+    "created_at": "2025-08-11T11:13:29.136435",
+    "processed": true,
+    "details": {},
+    "type": "todo",
+    "deadline": null,
+    "completed": false,
+    "priority": "medium"
+  },
+  {
+    "content": "我明天去香港出差",
+    "created_at": "2025-08-11T11:18:12.775930",
+    "processed": true,
+    "details": {
+      "weather": {
+        "condition": "晴朗",
+        "temperature": "25°C",
+        "suggestion": "天气适宜，建议穿轻便运动装备。"
+      },
+      "traffic": {
+        "condition": "畅通",
+        "estimated_time": "30分钟"
+      }
+    },
+    "type": "schedule",
+    "start_time": "2025-08-12T09:00:00",
+    "end_time": "2025-08-12T10:00:00",
+    "location": "香港出差"
+  },
+  {
+    "content": "给朋友买礼物",
+    "created_at": "2025-08-11T11:19:31.983965",
+    "processed": true,
+    "details": {},
+    "type": "todo",
+    "deadline": null,
+    "completed": false,
+    "priority": "medium"
+  }
+]
